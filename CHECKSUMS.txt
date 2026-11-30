@@ -1,0 +1,5 @@
+# SHA256 de los artefactos de la release v1.0.0
+# SHA256 of the v1.0.0 release assets
+#------------------------------------------------------------
+bbb403d8d6ca35283344f4bafb3fd0662c514b2aa92684711c6d56cd2091f76d  sc_admin_assistant_win_lin_v1.0.0.zip
+52c9b415d61ff04ee6e27d69ee0e89a190387a7a9200105cbdac3936b0bfb889  install_admin_assistant.ps1
